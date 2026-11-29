@@ -695,7 +695,7 @@ header {
     margin-bottom: 1.25rem;
 }
 
-.content ul li {
+.content ul > li {
     list-style-type: disc;
     margin-bottom: 0.5rem;
 }
